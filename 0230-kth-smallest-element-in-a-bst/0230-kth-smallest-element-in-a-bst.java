@@ -14,22 +14,22 @@
  * }
  */
 class Solution {
-    public List<Integer> arr;
+    public int ans = -1 ;
+    public int count = 0;
     public int kthSmallest(TreeNode root, int k) {
-        arr = new ArrayList<Integer>();
-        bstPreOrderTraversal(root);
-        int n = arr.size();
-        if( k-1>=n){
-            return -1;
-        }
-        return arr.get(k-1);
+        bstPreOrderTraversal(root, k);
+        return ans;
     }
-    public void bstPreOrderTraversal(TreeNode root){
+    public void bstPreOrderTraversal(TreeNode root,  int k){
         if(root==null){
             return;
         }
-        bstPreOrderTraversal(root.left);
-        arr.add(root.val);
-        bstPreOrderTraversal(root.right);
+        bstPreOrderTraversal(root.left, k);
+        count++;
+        if(count==k){
+            ans = root.val;
+            return;
+        }
+        bstPreOrderTraversal(root.right, k);
     }
 }
