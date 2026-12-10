@@ -19,32 +19,44 @@ class Solution {
         return null;
     }
     Node temp = head;
-    Node copyhead = new Node(head.val);
-    Node dummy = copyhead ;  
-    HashMap<Node, Node> hm = new HashMap<>();
-    hm.put(null, null);
-    hm.put(temp,dummy);
     while(temp!=null){
-        Node oldNode = temp.next; 
-        Node newNode=null;
-        if(oldNode!=null){
-            newNode = new Node(oldNode.val);
-        } 
-        dummy.next = newNode;
-        dummy = dummy.next;
-        temp = temp.next; 
-        hm.put(oldNode, newNode);
+        Node copyhead = new Node(temp.val);
+        Node next = temp.next;
+        temp.next = copyhead;
+        copyhead.next = next;
+        temp = temp.next.next;        
+    }
+    temp = head;
+    while(temp != null){
+        if(temp.random!=null && temp.next!=null){
+            temp.next.random = temp.random.next;
+        }
+        temp = temp.next.next;
     }
 
     temp = head;
-    dummy = copyhead;
-
+    Node resultHead = head.next;
+    Node dummy  = temp.next;
     while(temp!=null){
-        dummy.random = hm.get(temp.random);
-        temp = temp.next;
+        temp.next = temp.next.next;
+        if(dummy.next != null){ 
+            dummy.next = dummy.next.next;
+        }
         dummy = dummy.next;
+        temp = temp.next; 
     }
 
-    return copyhead;
+    return resultHead;
+
+
+
+
+
+
+
+
+
+
+
     }
 }
