@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0162-find-peak-element) |
 | [0229-majority-element-ii](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0229-majority-element-ii) |
+| [0239-sliding-window-maximum](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0239-sliding-window-maximum) |
 | [0493-reverse-pairs](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0493-reverse-pairs) |
 | [0496-next-greater-element-i](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0503-next-greater-element-ii) |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0076-minimum-window-substring) |
+| [0239-sliding-window-maximum](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0239-sliding-window-maximum) |
 | [0930-binary-subarrays-with-sum](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/1004-max-consecutive-ones-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/1248-count-number-of-nice-subarrays) |
@@ -316,4 +318,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0402-remove-k-digits](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0402-remove-k-digits) |
+## Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0239-sliding-window-maximum) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
