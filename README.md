@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0031-next-permutation) |
+| [0055-jump-game](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0055-jump-game) |
 | [0075-sort-colors](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0088-merge-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0128-longest-consecutive-sequence) |
@@ -258,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0055-jump-game) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0152-maximum-product-subarray](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0152-maximum-product-subarray) |
 | [0907-sum-of-subarray-minimums](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0907-sum-of-subarray-minimums) |
@@ -317,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0055-jump-game) |
 | [0402-remove-k-digits](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0402-remove-k-digits) |
 ## Queue
 |  |
