@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0503-next-greater-element-ii) |
 | [0901-online-stock-span](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0901-online-stock-span) |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0503-next-greater-element-ii) |
 | [0901-online-stock-span](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0901-online-stock-span) |
@@ -211,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0076-minimum-window-substring) |
 | [0257-binary-tree-paths](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0257-binary-tree-paths) |
+| [0402-remove-k-digits](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0402-remove-k-digits) |
 ## Sorting
 |  |
 | ------- |
@@ -306,4 +309,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0493-reverse-pairs) |
+## Greedy
+|  |
+| ------- |
+| [0402-remove-k-digits](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0402-remove-k-digits) |
 <!---LeetCode Topics End-->
