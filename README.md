@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0102-binary-tree-level-order-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0199-binary-tree-right-side-view) |
 | [0207-course-schedule](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0207-course-schedule) |
+| [0542-01-matrix](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0542-01-matrix) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0733-flood-fill) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0493-reverse-pairs](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0493-reverse-pairs) |
 | [0496-next-greater-element-i](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0503-next-greater-element-ii) |
+| [0542-01-matrix](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0735-asteroid-collision) |
 | [0875-koko-eating-bananas](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0875-koko-eating-bananas) |
@@ -267,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0085-maximal-rectangle](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0085-maximal-rectangle) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0240-search-a-2d-matrix-ii) |
+| [0542-01-matrix](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0733-flood-fill) |
 | [1901-find-a-peak-element-ii](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/1901-find-a-peak-element-ii) |
 ## Divide and Conquer
@@ -289,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0124-binary-tree-maximum-path-sum](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0152-maximum-product-subarray](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0152-maximum-product-subarray) |
 | [0410-split-array-largest-sum](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0410-split-array-largest-sum) |
+| [0542-01-matrix](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0542-01-matrix) |
 | [0907-sum-of-subarray-minimums](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0907-sum-of-subarray-minimums) |
 ## Quicksort
 |  |
