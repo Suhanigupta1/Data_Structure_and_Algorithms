@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0031-next-permutation) |
+| [0039-combination-sum](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0039-combination-sum) |
 | [0055-jump-game](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0055-jump-game) |
 | [0075-sort-colors](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0078-subsets) |
@@ -338,6 +339,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0022-generate-parentheses) |
+| [0039-combination-sum](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0039-combination-sum) |
 | [0078-subsets](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0078-subsets) |
 | [0257-binary-tree-paths](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0257-binary-tree-paths) |
 ## Math
