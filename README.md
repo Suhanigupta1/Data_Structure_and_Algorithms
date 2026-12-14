@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0079-word-search) |
 | [0098-validate-binary-search-tree](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0098-validate-binary-search-tree) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0130-surrounded-regions](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0130-surrounded-regions) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0055-jump-game) |
 | [0075-sort-colors](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0079-word-search) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0085-maximal-rectangle](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0088-merge-sorted-array) |
@@ -255,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0022-generate-parentheses) |
 | [0076-minimum-window-substring](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0076-minimum-window-substring) |
+| [0079-word-search](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0131-palindrome-partitioning) |
 | [0257-binary-tree-paths](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0257-binary-tree-paths) |
 | [0402-remove-k-digits](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0402-remove-k-digits) |
@@ -286,6 +289,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0085-maximal-rectangle) |
 | [0130-surrounded-regions](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0130-surrounded-regions) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0240-search-a-2d-matrix-ii) |
@@ -347,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0090-subsets-ii) |
 | [0131-palindrome-partitioning](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0131-palindrome-partitioning) |
 | [0257-binary-tree-paths](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0257-binary-tree-paths) |
