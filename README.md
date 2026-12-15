@@ -145,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0160-intersection-of-two-linked-lists) |
 | [0229-majority-element-ii](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0229-majority-element-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0424-longest-repeating-character-replacement) |
+| [0460-lfu-cache](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0460-lfu-cache) |
 | [0496-next-greater-element-i](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0496-next-greater-element-i) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0930-binary-subarrays-with-sum](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0930-binary-subarrays-with-sum) |
@@ -189,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0146-lru-cache](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0155-min-stack) |
+| [0460-lfu-cache](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0460-lfu-cache) |
 | [0901-online-stock-span](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0901-online-stock-span) |
 ## Monotonic Stack
 |  |
@@ -237,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0146-lru-cache) |
 | [0148-sort-list](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0160-intersection-of-two-linked-lists) |
+| [0460-lfu-cache](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0460-lfu-cache) |
 | [0876-middle-of-the-linked-list](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0876-middle-of-the-linked-list) |
 ## Two Pointers
 |  |
@@ -434,4 +437,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0146-lru-cache) |
+| [0460-lfu-cache](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0460-lfu-cache) |
 <!---LeetCode Topics End-->
