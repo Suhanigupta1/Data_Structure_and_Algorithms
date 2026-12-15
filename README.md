@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0051-n-queens) |
 | [0055-jump-game](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0055-jump-game) |
+| [0057-insert-interval](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0057-insert-interval) |
 | [0075-sort-colors](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0079-word-search) |
