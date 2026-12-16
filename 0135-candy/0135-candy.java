@@ -7,9 +7,6 @@ class Solution {
         }
 
         for(int j=0; j<n; j++){
-            if(j+1 < n && ratings[j+1] < ratings[j]){
-                ans[j] = Math.max(ans[j+1] + 1, ans[j]);
-            }
             if(j-1 >= 0 && ratings[j-1] < ratings[j]){
                 ans[j] = Math.max(ans[j-1] + 1, ans[j]);
             }
@@ -20,9 +17,7 @@ class Solution {
             if(k+1 < n && ratings[k+1] < ratings[k]){
                 ans[k] = Math.max(ans[k+1] + 1, ans[k]);
             }
-            if(k-1 >= 0 && ratings[k-1] < ratings[k]){
-                ans[k] = Math.max(ans[k-1] + 1, ans[k]);
-            }
+
         }
 
         int finalAns = 0;
