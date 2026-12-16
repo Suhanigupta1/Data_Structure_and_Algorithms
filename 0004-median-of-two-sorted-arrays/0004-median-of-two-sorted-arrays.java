@@ -4,9 +4,9 @@ class Solution {
         int m = nums2.length;
         int total = n+m;
         int k = (n + m + 1)/2;
-        if(n>m){
-            return findMedianSortedArrays(nums2, nums1);
-        }
+        // if(n>m){
+        //     return findMedianSortedArrays(nums2, nums1);
+        // }
 
         int start = Math.max(-1, k-m-1);
         int end = Math.min(k-1, n-1);
