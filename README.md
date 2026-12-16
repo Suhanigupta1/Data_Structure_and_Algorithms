@@ -184,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0503-next-greater-element-ii) |
+| [0678-valid-parenthesis-string](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0678-valid-parenthesis-string) |
 | [0735-asteroid-collision](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0735-asteroid-collision) |
 | [0901-online-stock-span](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0907-sum-of-subarray-minimums) |
@@ -276,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0257-binary-tree-paths) |
 | [0402-remove-k-digits](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0402-remove-k-digits) |
 | [0424-longest-repeating-character-replacement](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0424-longest-repeating-character-replacement) |
+| [0678-valid-parenthesis-string](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0678-valid-parenthesis-string) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## Sorting
 |  |
@@ -337,6 +339,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0435-non-overlapping-intervals) |
 | [0542-01-matrix](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0542-01-matrix) |
+| [0678-valid-parenthesis-string](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0678-valid-parenthesis-string) |
 | [0907-sum-of-subarray-minimums](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0907-sum-of-subarray-minimums) |
 ## Quicksort
 |  |
@@ -409,6 +412,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0402-remove-k-digits) |
 | [0410-split-array-largest-sum](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0435-non-overlapping-intervals) |
+| [0678-valid-parenthesis-string](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0678-valid-parenthesis-string) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Queue
 |  |
@@ -435,6 +439,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0022-generate-parentheses) |
+| [0678-valid-parenthesis-string](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0678-valid-parenthesis-string) |
 ## Algorithm X
 |  |
 | ------- |
