@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0240-search-a-2d-matrix-ii) |
 | [0410-split-array-largest-sum](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0410-split-array-largest-sum) |
+| [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0435-non-overlapping-intervals](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0435-non-overlapping-intervals) |
 | [0493-reverse-pairs](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0493-reverse-pairs) |
 | [0496-next-greater-element-i](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0496-next-greater-element-i) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0090-subsets-ii) |
 | [0137-single-number-ii](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0137-single-number-ii) |
+| [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -148,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0146-lru-cache) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0160-intersection-of-two-linked-lists) |
 | [0229-majority-element-ii](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0229-majority-element-ii) |
+| [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0424-longest-repeating-character-replacement](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0424-longest-repeating-character-replacement) |
 | [0460-lfu-cache](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0460-lfu-cache) |
 | [0496-next-greater-element-i](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0496-next-greater-element-i) |
@@ -456,4 +459,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0146-lru-cache](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0146-lru-cache) |
 | [0460-lfu-cache](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0460-lfu-cache) |
+## Trie
+|  |
+| ------- |
+| [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 <!---LeetCode Topics End-->
