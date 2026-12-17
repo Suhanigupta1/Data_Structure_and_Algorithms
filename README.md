@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [1707-maximum-xor-with-an-element-from-array](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/1707-maximum-xor-with-an-element-from-array) |
 | [1901-find-a-peak-element-ii](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/1901-find-a-peak-element-ii) |
 | [2104-sum-of-subarray-ranges](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/2104-sum-of-subarray-ranges) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0090-subsets-ii) |
 | [0137-single-number-ii](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0137-single-number-ii) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
+| [1707-maximum-xor-with-an-element-from-array](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/1707-maximum-xor-with-an-element-from-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -463,4 +465,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
+| [1707-maximum-xor-with-an-element-from-array](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/1707-maximum-xor-with-an-element-from-array) |
 <!---LeetCode Topics End-->
