@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0733-flood-fill) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1631-path-with-minimum-effort](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/1631-path-with-minimum-effort) |
 ## Binary Tree
@@ -67,12 +68,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0733-flood-fill) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1631-path-with-minimum-effort](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/1631-path-with-minimum-effort) |
 ## Graph Theory
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0207-course-schedule) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Topological Sort
 |  |
 | ------- |
@@ -352,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0435-non-overlapping-intervals) |
 | [0542-01-matrix](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0678-valid-parenthesis-string) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0907-sum-of-subarray-minimums](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0907-sum-of-subarray-minimums) |
 ## Quicksort
 |  |
@@ -435,6 +439,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0239-sliding-window-maximum) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1631-path-with-minimum-effort](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/1631-path-with-minimum-effort) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Monotonic Queue
@@ -477,4 +482,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1631-path-with-minimum-effort](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/1631-path-with-minimum-effort) |
+## Shortest Path
+|  |
+| ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0787-cheapest-flights-within-k-stops) |
 <!---LeetCode Topics End-->
