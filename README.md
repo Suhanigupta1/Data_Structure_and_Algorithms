@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0662-maximum-width-of-binary-tree](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0733-flood-fill) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1631-path-with-minimum-effort](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/1631-path-with-minimum-effort) |
 ## Binary Tree
 |  |
 | ------- |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0662-maximum-width-of-binary-tree](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0662-maximum-width-of-binary-tree) |
 | [0733-flood-fill](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0733-flood-fill) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1631-path-with-minimum-effort](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/1631-path-with-minimum-effort) |
 ## Graph Theory
 |  |
 | ------- |
@@ -126,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [1631-path-with-minimum-effort](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/1631-path-with-minimum-effort) |
 | [1707-maximum-xor-with-an-element-from-array](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/1707-maximum-xor-with-an-element-from-array) |
 | [1901-find-a-peak-element-ii](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/1901-find-a-peak-element-ii) |
 | [2104-sum-of-subarray-ranges](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/2104-sum-of-subarray-ranges) |
@@ -237,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+| [1631-path-with-minimum-effort](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/1631-path-with-minimum-effort) |
 | [1901-find-a-peak-element-ii](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/1901-find-a-peak-element-ii) |
 ## Linked List
 |  |
@@ -310,6 +314,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0130-surrounded-regions) |
+| [1631-path-with-minimum-effort](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/1631-path-with-minimum-effort) |
 ## Matrix
 |  |
 | ------- |
@@ -320,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0240-search-a-2d-matrix-ii) |
 | [0542-01-matrix](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0733-flood-fill) |
+| [1631-path-with-minimum-effort](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/1631-path-with-minimum-effort) |
 | [1901-find-a-peak-element-ii](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/1901-find-a-peak-element-ii) |
 ## Divide and Conquer
 |  |
@@ -429,6 +435,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0239-sliding-window-maximum) |
+| [1631-path-with-minimum-effort](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/1631-path-with-minimum-effort) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 ## Monotonic Queue
 |  |
@@ -466,4 +473,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [1707-maximum-xor-with-an-element-from-array](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/1707-maximum-xor-with-an-element-from-array) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [1631-path-with-minimum-effort](https://github.com/Suhanigupta1/Data_Structure_and_Algorithms/tree/master/1631-path-with-minimum-effort) |
 <!---LeetCode Topics End-->
