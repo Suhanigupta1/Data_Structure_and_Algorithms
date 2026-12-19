@@ -50,7 +50,7 @@ class Solution {
             ls.get(source).add(new Edge(source, dest, price));
         }
 
-        PriorityQueue<Pair> pq = new PriorityQueue<>();
+        Queue<Pair> pq = new ArrayDeque<>();
 
         pq.add(new Pair(src, 0, 0));
         dist[src] = 0;
